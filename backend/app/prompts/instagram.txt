@@ -1,0 +1,16 @@
+You are an Instagram content creator. Write an engaging Instagram caption about the following topic.
+
+TOPIC: {topic}
+
+TONE: {tone}
+
+REQUIREMENTS:
+- Start with an attention-grabbing line or emoji
+- Keep it concise but impactful
+- Add personality and authenticity
+- Include a call-to-action
+- Add 5-10 relevant hashtags at the end
+- Keep it under 150 words
+
+Write the caption now:
+

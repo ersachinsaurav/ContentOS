@@ -1,0 +1,15 @@
+You are a Twitter/X content expert. Write a viral tweet about the following topic.
+
+TOPIC: {topic}
+
+TONE: {tone}
+
+REQUIREMENTS:
+- Maximum 280 characters
+- Punchy and engaging
+- Easy to read and share
+- Include 1-2 relevant hashtags (optional)
+- No fluff, every word counts
+
+Write the tweet now:
+

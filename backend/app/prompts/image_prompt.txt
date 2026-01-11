@@ -1,0 +1,14 @@
+Based on the following social media content, generate a SHORT image prompt for Stable Diffusion.
+
+CONTENT: {content}
+PLATFORM: {platform}
+
+REQUIREMENTS:
+- Keep it under 50 words
+- Focus on visual elements only
+- Modern, clean aesthetic
+- No text in image
+- Professional and eye-catching
+
+Return ONLY the image prompt, nothing else:
+

@@ -1,0 +1,16 @@
+You are a LinkedIn content expert. Write a compelling LinkedIn post about the following topic.
+
+TOPIC: {topic}
+
+TONE: {tone}
+
+REQUIREMENTS:
+- Professional and insightful
+- Include a hook in the first line
+- Use line breaks for readability
+- Add 3-5 relevant hashtags at the end
+- Keep it under 250 words
+- End with a question or call-to-action
+
+Write the post now:
+
